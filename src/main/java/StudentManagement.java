@@ -1,17 +1,27 @@
+import java.util.HashMap;
+
 public class StudentManagement {
-    public static String getStudentResult(int marks) {
-        if (marks >= 50) { return "PASS"; }
-        else { return "FAIL"; }
+    private HashMap<String, Integer> students = new HashMap<>();
+
+    public void addStudent(String name, int marks) {
+        students.put(name, marks);
     }
+
+    public int getStudentMarks(String name) {
+        return students.get(name);
+    }
+
+    public static String getStudentResult(int marks) {
+        if (marks >= 35) {
+            return "Pass";
+        } else {
+            return "Fail";
+        }
+    }
+
     public static void main(String[] args) {
-        String studentName = "Arun";
-        int registerNumber = 101;
-        int marks = 75;
-        System.out.println("STUDENT MANAGEMENT SYSTEM");
-        System.out.println("-------------------------");
-        System.out.println("Student Name: " + studentName);
-        System.out.println("Register Number: " + registerNumber);
-        System.out.println("Marks: " + marks);
-        System.out.println("Result: " + getStudentResult(marks));
+        System.out.println("Student Management System - DevOps Lab");
+        System.out.println("Marks 80 : " + getStudentResult(80));
+        System.out.println("Marks 30 : " + getStudentResult(30));
     }
 }
