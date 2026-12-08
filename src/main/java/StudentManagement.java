@@ -19,9 +19,12 @@ public class StudentManagement {
         }
     }
 
-    public static void main(String[] args) {
-        System.out.println("Student Management System - DevOps Lab");
-        System.out.println("Marks 80 : " + getStudentResult(80));
-        System.out.println("Marks 30 : " + getStudentResult(30));
-    }
+   public static void main(String[] args) {
+    System.out.println("STUDENT MANAGEMENT SYSTEM");
+    System.out.println("-------------------------");
+    System.out.println("Student Name: Arun");
+    System.out.println("Register Number: 101");
+    System.out.println("Marks: 75");
+    System.out.println("Result: " + getStudentResult(75));
+}
 }
